@@ -1,0 +1,65 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+html{
+    -webkit-text-size-adjust: 100%;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+figure{
+    margin: 0;
+}
+
+body{
+    min-height: 100vh;
+}
+
+ul,
+ol{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+img,
+picture,
+video,
+canvas{
+    display: block;
+    max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select{
+    font:inherit;
+    color: inherit;
+}
+
+button{
+    cursor: pointer;
+}
+
+a{
+    color: inherit;
+    text-decoration: none;
+}
+
+button:disabled{
+    cursor: not-allowed;
+}
+
+[hidden]{
+    display: none !important;
+}

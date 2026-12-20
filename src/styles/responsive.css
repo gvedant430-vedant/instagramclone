@@ -1,0 +1,58 @@
+/* Desktop defaults */
+
+:root {
+  --layout-sidebar-width: var(--sidebar-width);
+  --layout-header-height: 0px;
+  --layout-bottom-nav-height: 0px;
+}
+
+/* Extra-large desktop */
+
+@media (min-width: 1920px) {
+  :root {
+    --layout-sidebar-width: var(--sidebar-wide-width);
+  }
+}
+
+/* Tablet and compact desktop */
+
+@media (max-width: 1263px) {
+  :root {
+    --layout-sidebar-width: var(--sidebar-collapsed-width);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  :root {
+    --layout-sidebar-width: 0px;
+    --layout-header-height: var(--mobile-header-height);
+    --layout-bottom-nav-height: var(--mobile-nav-height);
+  }
+
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* Tablet and desktop */
+
+@media (min-width: 768px) {
+  .show-mobile {
+    display: none !important;
+  }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
