@@ -1,0 +1,646 @@
+/* ========================================
+   1. AVATAR
+======================================== */
+
+.ig-avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+}
+
+.ig-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.ig-avatar-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+}
+
+.ig-avatar-story {
+  padding: 3px;
+  background: var(--story-gradient);
+}
+
+.ig-avatar-story img,
+.ig-avatar-story .ig-avatar-fallback {
+  border: 2px solid var(--bg-primary);
+}
+
+.ig-avatar-button {
+  display: inline-flex;
+  border-radius: 50%;
+}
+
+/* ========================================
+   2. BUTTON
+======================================== */
+
+.ig-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: var(--font-semibold);
+  transition:
+    background-color var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+.ig-button-sm {
+  min-height: 28px;
+  padding: 4px 12px;
+  font-size: var(--font-sm);
+}
+
+.ig-button-md {
+  min-height: 32px;
+  padding: 8px 16px;
+  font-size: var(--font-base);
+}
+
+.ig-button-lg {
+  min-height: 44px;
+  padding: 12px 20px;
+  font-size: var(--font-md);
+}
+
+.ig-button-primary {
+  background: var(--color-primary);
+  color: var(--color-black);
+}
+
+.ig-button-primary:not(:disabled):hover {
+  background: var(--color-primary-hover);
+}
+
+.ig-button-secondary {
+  background: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.ig-button-secondary:not(:disabled):hover {
+  background: var(--bg-active);
+}
+
+.ig-button-danger {
+  background: #c62828;
+  color: var(--color-white);
+}
+
+.ig-button-danger:not(:disabled):hover {
+  background: #b71c1c;
+}
+
+.ig-button-ghost {
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.ig-button-ghost:not(:disabled):hover {
+  background: var(--bg-hover);
+}
+
+.ig-button-full {
+  width: 100%;
+}
+
+.ig-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   3. ICON BUTTON
+======================================== */
+
+.ig-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-width: 36px;
+  min-height: 36px;
+  padding: var(--space-1);
+  border-radius: var(--radius-md);
+  color: var(--text-primary);
+  transition: opacity var(--transition-fast);
+}
+
+.ig-icon-button:not(:disabled):hover {
+  opacity: 0.65;
+}
+
+.ig-icon-button-active {
+  color: var(--color-danger);
+}
+
+.ig-icon-button:disabled {
+  opacity: 0.4;
+}
+
+/* ========================================
+   4. INPUT AND TEXTAREA
+======================================== */
+
+.ig-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 100%;
+}
+
+.ig-field label {
+  font-size: var(--font-base);
+  font-weight: var(--font-semibold);
+}
+
+.ig-input,
+.ig-textarea {
+  width: 100%;
+}
+
+.ig-input-error {
+  border-color: var(--color-danger);
+}
+
+.ig-field-error {
+  color: var(--color-danger);
+}
+
+.ig-character-count {
+  text-align: right;
+  color: var(--text-secondary);
+}
+
+.ig-textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+/* ========================================
+   5. MODAL
+======================================== */
+
+.ig-modal {
+  position: fixed;
+  inset: 0;
+  width: calc(100% - 32px);
+  max-width: 500px;
+  max-height: 90dvh;
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-xl);
+  background: var(--bg-modal);
+  color: var(--text-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.ig-modal[open] {
+  animation: scaleIn 200ms ease;
+}
+
+.ig-modal::backdrop {
+  background: var(--overlay-color);
+}
+
+.ig-modal-sm {
+  max-width: 400px;
+}
+
+.ig-modal-md {
+  max-width: 500px;
+}
+
+.ig-modal-lg {
+  max-width: 800px;
+}
+
+.ig-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-primary);
+}
+
+.ig-modal-header h2 {
+  font-size: var(--font-md);
+}
+
+.ig-modal-body {
+  padding: var(--space-4);
+}
+
+/* ========================================
+   6. DRAWER
+======================================== */
+
+.ig-drawer {
+  top: 0;
+  bottom: 0;
+  width: min(400px, 100%);
+  max-width: 100%;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  border-radius: 0;
+}
+
+.ig-drawer-left {
+  left: 0;
+  right: auto;
+}
+
+.ig-drawer-right {
+  right: 0;
+  left: auto;
+}
+
+/* ========================================
+   7. DROPDOWN
+======================================== */
+
+.ig-dropdown {
+  position: relative;
+  display: inline-flex;
+}
+
+.ig-dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  font-size: var(--icon-lg);
+}
+
+.ig-dropdown-content {
+  position: absolute;
+  top: calc(100% + 6px);
+  z-index: var(--z-dropdown);
+  min-width: 180px;
+  max-width: calc(100vw - 32px);
+  overflow: hidden;
+  background: var(--bg-modal);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  animation: fadeIn 150ms ease;
+}
+
+.ig-dropdown-right {
+  right: 0;
+}
+
+.ig-dropdown-left {
+  left: 0;
+}
+
+.ig-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+}
+
+.ig-dropdown-item:not(:disabled):hover {
+  background: var(--bg-hover);
+}
+
+.ig-dropdown-item:disabled {
+  opacity: 0.5;
+}
+
+.ig-danger-text {
+  color: var(--color-danger);
+}
+
+/* ========================================
+   8. TOOLTIP
+======================================== */
+
+.ig-tooltip-wrapper {
+  position: relative;
+  display: inline-flex;
+}
+
+.ig-tooltip-trigger {
+  display: inline-flex;
+}
+
+.ig-tooltip {
+  position: absolute;
+  z-index: var(--z-tooltip);
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  background: #262626;
+  color: #ffffff;
+  font-size: var(--font-sm);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-fast);
+}
+
+.ig-tooltip-wrapper:hover .ig-tooltip,
+.ig-tooltip-wrapper:focus-within .ig-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ig-tooltip-top {
+  bottom: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.ig-tooltip-bottom {
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.ig-tooltip-left {
+  right: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ig-tooltip-right {
+  left: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* ========================================
+   9. LOADER
+======================================== */
+
+.ig-loader {
+  display: inline-block;
+  flex-shrink: 0;
+  border: 2px solid var(--border-primary);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+/* ========================================
+   10. SKELETON
+======================================== */
+
+.ig-skeleton {
+  max-width: 100%;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  animation: pulse 1.5s ease infinite;
+}
+
+.ig-skeleton-circle {
+  border-radius: 50%;
+}
+
+/* ========================================
+   11. TOAST
+======================================== */
+
+.ig-toast {
+  position: fixed;
+  bottom: calc(
+    var(--layout-bottom-nav-height) +
+    var(--space-6) +
+    env(safe-area-inset-bottom, 0px)
+  );
+  left: 50%;
+  z-index: var(--z-toast);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: max-content;
+  max-width: calc(100% - 32px);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: #262626;
+  color: #ffffff;
+  box-shadow: var(--shadow-md);
+  animation: fadeIn 200ms ease;
+}
+
+.ig-toast-icon {
+  display: inline-flex;
+  font-size: var(--icon-md);
+}
+
+.ig-toast-success .ig-toast-icon {
+  color: var(--color-success);
+}
+
+.ig-toast-error .ig-toast-icon {
+  color: var(--color-danger);
+}
+
+.ig-toast-info .ig-toast-icon {
+  color: var(--color-primary);
+}
+
+.ig-toast button {
+  display: inline-flex;
+  margin-left: auto;
+  padding: var(--space-1);
+  color: #ffffff;
+}
+
+/* ========================================
+   12. EMPTY AND ERROR STATE
+======================================== */
+
+.ig-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-4);
+  text-align: center;
+}
+
+.ig-empty-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border: 2px solid var(--text-primary);
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+/* ========================================
+   13. CONFIRM DIALOG
+======================================== */
+
+.ig-confirm-dialog {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  text-align: center;
+}
+
+/* ========================================
+   14. MEDIA CAROUSEL
+======================================== */
+
+.ig-carousel {
+  width: 100%;
+}
+
+.ig-carousel-media {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: var(--bg-secondary);
+}
+
+.ig-carousel-media img,
+.ig-carousel-media video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ig-carousel-prev,
+.ig-carousel-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+}
+
+.ig-carousel-prev {
+  left: 8px;
+}
+
+.ig-carousel-next {
+  right: 8px;
+}
+
+.ig-carousel-prev button,
+.ig-carousel-next button {
+  color: #000000;
+}
+
+.ig-carousel-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2);
+}
+
+.ig-carousel-dot {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+}
+
+.ig-carousel-dot::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--text-muted);
+}
+
+.ig-carousel-dot.active::after {
+  background: var(--color-primary);
+}
+
+/* ========================================
+   15. VIDEO PLAYER
+======================================== */
+
+.ig-video {
+  display: block;
+  width: 100%;
+  max-height: 80dvh;
+  background: #000000;
+  object-fit: contain;
+}
+
+.ig-video-placeholder {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+  background: var(--bg-tertiary);
+  color: var(--text-secondary);
+}
+
+/* ========================================
+   16. TEMPORARY COMPONENT SHOWCASE
+======================================== */
+
+.ig-demo-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  padding: var(--space-5);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-lg);
+}
+
+.ig-demo-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.ig-demo-media {
+  width: 100%;
+  max-width: 470px;
+}
+
+/* ========================================
+   17. MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 479px) {
+  .ig-modal {
+    width: calc(100% - 24px);
+  }
+
+  .ig-drawer {
+    width: 100%;
+  }
+
+  .ig-demo-section {
+    padding: var(--space-3);
+  }
+
+  .ig-toast {
+    width: calc(100% - 32px);
+  }
+}

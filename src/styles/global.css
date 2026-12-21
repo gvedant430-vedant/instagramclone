@@ -5,6 +5,7 @@
 @import "./components.css";
 @import "./layout.css";
 @import "./animations.css";
+@import "../components/common/common.css";
 @import "./responsive.css";
 
 html {
